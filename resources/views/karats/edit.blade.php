@@ -6,7 +6,7 @@
     {{-- Header --}}
     <div class="flex items-center justify-between mb-6">
         <h2 class="text-2xl font-bold text-gray-800 dark:text-gray-100 flex items-center gap-2">
-            <i class="fa-solid fa-pen-to-square text-blue-600"></i> Edit Gold Carat
+            <i class="fa-solid fa-pen-to-square text-blue-600"></i> Edit Gold Carats
         </h2>
     </div>
 
